@@ -1,6 +1,10 @@
-export function createProductCard(product, showNewBadge = false) {
+export function createProductCard(product, showNewBadge = false, index = 0) {
     return `
-        <div class="product-card">
+        <div 
+            class="product-card"
+            data-animate="fade-up"
+            data-delay="${index * 150}"
+        >
             <div class="product-image">
                 ${showNewBadge && product.isNew ? '<span class="product-badge">NEW</span>' : ''}
                 

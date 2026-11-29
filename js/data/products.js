@@ -45,7 +45,7 @@ export const products = [
         category: "Sneakers",
         price: 45000,
         image: "assets/images//hero_4.webp",
-        isFeatured: true,
+        isFeatured: false,
         isNew: true
     },
 
@@ -55,7 +55,7 @@ export const products = [
         category: "Formal Shoes",
         price: 65000,
         image: "assets/images/hero_3.webp",
-        isFeatured: true,
+        isFeatured: false,
         isNew: false
     },
 
@@ -65,7 +65,7 @@ export const products = [
         category: "Sneakers",
         price: 55000,
         image: "assets/images/hero_2.webp",
-        isFeatured: true,
+        isFeatured: false,
         isNew: true
     },
 
@@ -75,7 +75,7 @@ export const products = [
         category: "Sneakers",
         price: 45000,
         image: "assets/images/hero_1.webp",
-        isFeatured: true,
+        isFeatured: false,
         isNew: true
     }
 ];
