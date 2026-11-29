@@ -44,9 +44,9 @@
 }
 
 /* Reset */
-* {
+/* * {
   outline: 1px solid red !important;
-}
+} */
 *,
 *::before,
 *::after {
