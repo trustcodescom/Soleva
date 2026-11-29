@@ -44,7 +44,9 @@
 }
 
 /* Reset */
-
+* {
+  outline: 1px solid red !important;
+}
 *,
 *::before,
 *::after {
@@ -59,6 +61,8 @@ html {
 }
 
 body {
+    overflow-x: clip;
+    max-width: 100%;
     min-height: 100vh;
     font-family: var(--font-body);
     background-color: var(--color-background);
