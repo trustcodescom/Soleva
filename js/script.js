@@ -1,6 +1,7 @@
 import "./hero.js";
 import "./navigation.js"
 import "./contact.js"
+import "./shop.js";
 import { observeAnimations } from "./animation.js";
 observeAnimations();
 

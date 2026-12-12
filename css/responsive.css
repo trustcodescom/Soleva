@@ -299,14 +299,16 @@
     }
 
     .about-hero-content h1,
-    .contact-hero-content h1 {
+    .contact-hero-content h1,
+    .shop-hero-content h1 {
         margin-bottom: .9rem;
         font-size: 2.3rem;
         font-weight: 500;
     }
 
     .about-hero-content p,
-    .contact-hero-content p {
+    .contact-hero-content p,
+    .shop-hero-content p {
         color: rgba(255, 255, 255, .8);
         font-size: 1.1rem;
         line-height: 1.7;
@@ -437,18 +439,21 @@
     /* CONTACT SECTION */
     
     .contact-hero,
-    .about-hero {
+    .about-hero,
+    .shop-hero {
         height: 300px;
     }
     .about-hero-content h1,
-    .contact-hero-content h1 {
+    .contact-hero-content h1,
+    .shop-hero-content h1 {
         margin-bottom: .9rem;
         font-size: 2.5rem;
         font-weight: 500;
     }
 
     .about-hero-content p,
-    .contact-hero-content p {
+    .contact-hero-content p,
+    .shop-hero-content p {
         color: rgba(255, 255, 255, .8);
         font-size: 1.3rem;
         line-height: 1.7;
@@ -578,14 +583,16 @@
 
     /* ===== about_us Page ===== */
     .about-hero-content h1,
-    .contact-hero-content h1 {
+    .contact-hero-content h1,
+    .shop-hero-content h1 {
         margin-bottom: .9rem;
         font-size: 2.7rem;
         font-weight: 500;
     }
 
     .about-hero-content p,
-    .contact-hero-content p {
+    .contact-hero-content p,
+    .shop-hero-content p {
         color: rgba(255, 255, 255, .8);
         font-size: 1.5rem;
         line-height: 1.7;
