@@ -1,0 +1,962 @@
+export const products = [
+    {
+        id: 1,
+        name: "Classic Everyday Sneakers",
+        category: "Sneakers",
+        gender: "men",
+        price: 35000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Versatile everyday sneakers designed for comfort and effortless casual styling.",
+        colors: ["Black", "White", "Brown"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 2,
+        name: "Premium Leather Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 75000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Elegant leather loafers crafted for polished outfits and sophisticated occasions.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 3,
+        name: "Urban Street Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 25000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Modern street-inspired sneakers made for relaxed everyday outfits.",
+        colors: ["Black", "White", "Blue"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 4,
+        name: "Minimalist White Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 42000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Clean minimalist sneakers that pair easily with casual and smart-casual outfits.",
+        colors: ["White", "Beige"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: false
+    },
+    {
+        id: 5,
+        name: "Everyday Comfort Trainers",
+        category: "Sneakers",
+        gender: "men",
+        price: 45000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Comfort-focused trainers suitable for daily activities and casual outings.",
+        colors: ["Black", "White"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 6,
+        name: "Classic Office Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 55000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Timeless office loafers designed to complement formal and business outfits.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: false
+    },
+    {
+        id: 7,
+        name: "Retro Street Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 38000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Retro-inspired sneakers bringing a classic look to modern streetwear.",
+        colors: ["Blue", "White", "Black"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 8,
+        name: "Essential Casual Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 32000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Simple and versatile casual sneakers for comfortable everyday wear.",
+        colors: ["White", "Black", "Beige"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 9,
+        name: "Signature Street Sneakers",
+        category: "Sneakers",
+        gender: "men",
+        price: 48000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Statement sneakers designed to give everyday streetwear a distinctive finish.",
+        colors: ["Black", "Brown"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 10,
+        name: "Executive Leather Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 68000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Refined leather loafers for formal events, meetings and smart occasions.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 11,
+        name: "Urban Flex Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 55000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Flexible everyday sneakers designed for relaxed movement and casual style.",
+        colors: ["Black", "Blue", "White"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 12,
+        name: "Beige Everyday Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 46000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Neutral-toned sneakers that bring understated style to everyday outfits.",
+        colors: ["Beige", "White"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: false
+    },
+    {
+        id: 13,
+        name: "Modern Everyday Trainers",
+        category: "Sneakers",
+        gender: "men",
+        price: 43000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Modern trainers with a versatile design for daily casual styling.",
+        colors: ["Black", "White"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 14,
+        name: "Classic Brown Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 62000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Classic brown loafers designed to add a sophisticated touch to formal wear.",
+        colors: ["Brown"],
+        sizes: [40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: false
+    },
+    {
+        id: 15,
+        name: "Street Culture Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 57000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Bold streetwear sneakers for customers who enjoy a modern casual look.",
+        colors: ["Black", "Red", "White"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 16,
+        name: "Pure Comfort Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 39000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Comfortable sneakers designed for simple styling and everyday use.",
+        colors: ["White", "Black", "Beige"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 17,
+        name: "Premium Lifestyle Sneakers",
+        category: "Sneakers",
+        gender: "men",
+        price: 52000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Premium-inspired lifestyle sneakers for effortless everyday outfits.",
+        colors: ["Black", "Brown", "White"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 18,
+        name: "Refined Leather Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 72000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Refined leather loafers that combine timeless styling with everyday versatility.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 19,
+        name: "Active Street Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 49000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Sport-inspired casual sneakers for an active and relaxed lifestyle.",
+        colors: ["Blue", "Black", "White"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 20,
+        name: "Clean Look Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 44000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Cleanly styled sneakers that work well with a wide range of casual outfits.",
+        colors: ["White", "Beige"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: false
+    },
+    {
+        id: 21,
+        name: "Daily Motion Sneakers",
+        category: "Sneakers",
+        gender: "men",
+        price: 36000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Versatile sneakers designed to keep everyday outfits comfortable and stylish.",
+        colors: ["Black", "White"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 22,
+        name: "Modern Formal Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 64000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Modern formal loafers suited to office wear and special occasions.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: false
+    },
+    {
+        id: 23,
+        name: "City Runner Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 58000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "City-inspired sneakers for casual days and everyday movement.",
+        colors: ["Black", "Blue"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 24,
+        name: "Neutral Tone Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 47000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Neutral everyday sneakers designed for understated casual styling.",
+        colors: ["Beige", "White", "Brown"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 25,
+        name: "Urban Classic Sneakers",
+        category: "Sneakers",
+        gender: "men",
+        price: 51000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "A classic sneaker silhouette with a modern urban-inspired finish.",
+        colors: ["Black", "White", "Brown"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 26,
+        name: "Signature Leather Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 78000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Signature leather loafers designed for timeless and sophisticated dressing.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 27,
+        name: "Street Edge Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 53000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Contemporary street sneakers designed to make casual outfits stand out.",
+        colors: ["Black", "Red", "Blue"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 28,
+        name: "Everyday White Trainers",
+        category: "Sneakers",
+        gender: "women",
+        price: 41000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Simple white trainers that fit effortlessly into a casual wardrobe.",
+        colors: ["White", "Beige"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: false
+    },
+    {
+        id: 29,
+        name: "Weekend Casual Sneakers",
+        category: "Sneakers",
+        gender: "men",
+        price: 34000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Relaxed casual sneakers for weekends, outings and everyday activities.",
+        colors: ["Black", "White"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 30,
+        name: "Classic Black Loafers",
+        category: "Formal Shoes",
+        gender: "men",
+        price: 69000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Classic black loafers for smart outfits, office wear and formal occasions.",
+        colors: ["Black"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "Out of Stock",
+        isFeatured: false,
+        isNew: false
+    },
+    {
+        id: 31,
+        name: "Modern Street Trainers",
+        category: "Sneakers",
+        gender: "women",
+        price: 56000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Modern street trainers combining casual styling with everyday versatility.",
+        colors: ["Black", "Blue", "White"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 32,
+        name: "Soft Beige Sneakers",
+        category: "Sneakers",
+        gender: "women",
+        price: 49000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Soft neutral styling makes these sneakers easy to pair with everyday outfits.",
+        colors: ["Beige", "White"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 33,
+        name: "Premium Daily Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 59000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Premium-style daily sneakers for customers who value comfort and versatility.",
+        colors: ["Black", "Brown", "White"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 34,
+        name: "Luxury Finish Loafers",
+        category: "Formal Shoes",
+        gender: "unisex",
+        price: 82000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Elegant loafers with a refined appearance for smart and formal dressing.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 35,
+        name: "Dynamic Street Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 61000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Dynamic street-inspired sneakers for relaxed and expressive everyday style.",
+        colors: ["Black", "Red", "Blue"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 36,
+        name: "Minimal Everyday Trainers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 40000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Minimal trainers designed for comfortable everyday wear and simple styling.",
+        colors: ["White", "Beige", "Black"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: false
+    },
+    {
+        id: 37,
+        name: "Classic Streetwear Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 46000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Classic streetwear sneakers designed for versatile everyday outfits.",
+        colors: ["Black", "White", "Brown"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 38,
+        name: "Timeless Formal Loafers",
+        category: "Formal Shoes",
+        gender: "unisex",
+        price: 71000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Timeless formal loafers designed to complement smart and professional outfits.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: false
+    },
+    {
+        id: 39,
+        name: "Urban Motion Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 54000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Versatile urban sneakers for daily movement and modern casual dressing.",
+        colors: ["Black", "Blue", "White"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "Out of Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 40,
+        name: "Essential Neutral Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 43000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Neutral sneakers designed to blend effortlessly with casual wardrobes.",
+        colors: ["Beige", "White", "Brown"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 41,
+        name: "Signature Comfort Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 50000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Signature everyday sneakers designed for comfort and easy styling.",
+        colors: ["Black", "White", "Brown"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 42,
+        name: "Premium Classic Loafers",
+        category: "Formal Shoes",
+        gender: "unisex",
+        price: 76000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Premium classic loafers for customers who appreciate timeless formal footwear.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 43,
+        name: "Contemporary Urban Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 60000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Contemporary sneakers designed to bring a fresh look to casual streetwear.",
+        colors: ["Black", "Blue", "Red"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: true
+    },
+    {
+        id: 44,
+        name: "Everyday Essential Trainers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 37000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Everyday trainers designed for simple outfits and comfortable casual wear.",
+        colors: ["White", "Black"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: true,
+        isNew: false
+    },
+    {
+        id: 45,
+        name: "Modern Lifestyle Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 47000,
+        image: "assets/images/hero_4.webp",
+        images: [
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp",
+            "assets/images/hero_4.webp"
+        ],
+        description: "Modern lifestyle sneakers designed for relaxed daily wear and casual styling.",
+        colors: ["Black", "White", "Beige"],
+        sizes: [39, 40, 41, 42, 43, 44],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 46,
+        name: "Elegant Leather Loafers",
+        category: "Formal Shoes",
+        gender: "unisex",
+        price: 73000,
+        image: "assets/images/hero_3.webp",
+        images: [
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp",
+            "assets/images/hero_3.webp"
+        ],
+        description: "Elegant leather loafers suited to formal events and smart everyday outfits.",
+        colors: ["Black", "Brown"],
+        sizes: [40, 41, 42, 43, 44, 45],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: false
+    },
+    {
+        id: 47,
+        name: "Street Edition Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 52000,
+        image: "assets/images/hero_2.webp",
+        images: [
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp",
+            "assets/images/hero_2.webp"
+        ],
+        description: "Street-inspired sneakers designed for distinctive casual outfits.",
+        colors: ["Black", "Blue", "White"],
+        sizes: [39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    },
+    {
+        id: 48,
+        name: "Classic Neutral Sneakers",
+        category: "Sneakers",
+        gender: "unisex",
+        price: 45000,
+        image: "assets/images/hero_1.webp",
+        images: [
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp",
+            "assets/images/hero_1.webp"
+        ],
+        description: "Classic neutral sneakers designed for versatile everyday styling.",
+        colors: ["Beige", "White", "Brown"],
+        sizes: [38, 39, 40, 41, 42, 43],
+        availability: "In Stock",
+        isFeatured: false,
+        isNew: true
+    }
+];

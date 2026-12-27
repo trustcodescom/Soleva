@@ -458,6 +458,57 @@
         font-size: 1.3rem;
         line-height: 1.7;
     }
+
+
+    /* SEARCH */
+    .search-container {
+        position: relative;
+    }
+
+    /* SEARCH FORM */
+    .search-form {
+        top: calc(100% + 0.75rem);
+        right: -70px;
+        width: 320px;
+        padding: 0.6rem 0.75rem;
+        border-radius: var(--radius-medium);
+        box-shadow: var(--box--shadow);
+    }
+
+    .search-input {
+        font-size: 0.9rem;
+    }
+
+    /* SEARCH RESULTS */
+    .search-results {
+        top: calc(100% + 4.5rem);
+        right: -70px;
+        width: 320px;
+        max-height: 420px;
+        border-radius: var(--radius-medium);
+        box-shadow: var(--box--shadow);
+    }
+
+    .search-result-item {
+        padding: 0.85rem;
+    }
+
+    .search-result-item img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .search-result-info h4 {
+        font-size: 0.9rem;
+    }
+
+    .search-result-info p {
+        font-size: 0.75rem;
+    }
+
+    .search-result-info span {
+        font-size: 0.85rem;
+    }
 }
 
 /* Desktop Styles */

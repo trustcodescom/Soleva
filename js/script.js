@@ -2,6 +2,10 @@ import "./hero.js";
 import "./navigation.js"
 import "./contact.js"
 import "./shop.js";
+import "./product.js";
+import "./cart-ui.js";
+import "./cart-page.js";
+import "./checkout.js";
 import { observeAnimations } from "./animation.js";
 observeAnimations();
 

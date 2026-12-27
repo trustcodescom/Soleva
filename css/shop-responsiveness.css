@@ -56,10 +56,9 @@
         display: grid;
         grid-template-columns: 250px minmax(0, 1fr);
         gap: 2rem;
-        align-items: stretch;
+        align-items: start;
 
-        height: calc(100vh - -200px);
-        overflow: hidden;
+        width: 100%;
     }
 
     /* FILTER SIDEBAR */
@@ -73,7 +72,7 @@
         min-width: 0;
         max-width: none;
 
-        height: 100%;
+        height: auto;
         max-height: none;
 
         padding: 1.5rem;
@@ -85,9 +84,7 @@
         transform: none;
         visibility: visible;
 
-        overflow-x: hidden;
-        overflow-y: auto;
-
+        overflow: visible;
         z-index: 1;
     }
 
@@ -149,20 +146,19 @@
     .shop-products {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem 1.2rem;
 
-        height: 100%;
+        height: auto;
         min-height: 0;
 
         grid-auto-rows: max-content;
         align-content: start;
 
-        overflow-y: auto;
-        overflow-x: hidden;
-        overscroll-behavior-y: auto;
-        
+        overflow: visible;
         padding-bottom: 1rem;
     }
-    /* hover effect to the product cards. */
+
+    /* PRODUCT HOVER EFFECTS */
     .product-card {
         transition: transform var(--transition-smooth);
     }

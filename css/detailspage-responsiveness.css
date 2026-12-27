@@ -1,0 +1,72 @@
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (min-width: 768px) {
+
+    .product-detail-section {
+        padding: 3rem 2rem;
+    }
+
+    .product-detail-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 2.5rem;
+    }
+
+    .main-product-image {
+        height: 450px;
+    }
+
+    .product-information {
+        gap: 1.75rem;
+    }
+
+    .product-heading h1 {
+        font-size: 2rem;
+    }
+
+    .related-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+
+/* =================================
+   DESKTOP RESPONSIVE
+================================= */
+
+@media (min-width: 1200px) {
+
+    .product-detail-section {
+        padding: 4rem 2rem;
+    }
+
+    .product-detail-container {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 4rem;
+    }
+
+    .main-product-image {
+        height: 520px;
+    }
+
+    .product-heading h1 {
+        font-size: 2.3rem;
+    }
+
+    .product-extra-info {
+        margin-top: 5rem;
+    }
+
+    .related-products {
+        margin-top: 5rem;
+    }
+
+    .related-products-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+}

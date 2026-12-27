@@ -93,22 +93,36 @@
                 <!-- Header Actions -->
                <div class="header-actions">
                     <!-- Search --> 
-                    <div class="search-container"> 
-                        <button class="search-toggle" aria-label="Open search" aria-expanded="false"> <i class="fa-solid fa-magnifying-glass"></i> </button>
+                    <div class="search-container">
+                        <button
+                            class="search-toggle"
+                            type="button"
+                            aria-label="Open search"
+                            aria-expanded="false"
+                        >
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
 
                         <form class="search-form" role="search">
+
                             <input
                                 type="search"
                                 class="search-input"
                                 id="search-input"
                                 placeholder="Search shoes..."
                                 aria-label="Search shoes"
+                                autocomplete="off"
                             >
+
                             <button type="submit" aria-label="Submit search">
                                 <i class="fa-solid fa-arrow-right"></i>
                             </button>
+
                         </form>
-                        
+
+                        <!-- SEARCH RESULTS -->
+                        <div class="search-results" id="search-results"></div>
+
                     </div> 
                     <!-- Account Dropdown -->
                     <div class="account-container">

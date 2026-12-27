@@ -1,3 +1,7 @@
+/* main {
+    max-width: 1400px;
+    margin: 0 auto;
+} */
 .shop-hero {
     position: relative;
     width: 100%;
@@ -611,4 +615,17 @@
 
 .load-more-btn[hidden] {
     display: none;
+}
+
+
+.product-info h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+    min-height: 2.8em;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
 }

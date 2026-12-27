@@ -1,3 +1,4 @@
+import { products } from "./data/products.js";
 document.addEventListener("DOMContentLoaded", () => {
     // Mobile navigation
     const menuBtn = document.querySelector(".menu-btn");
@@ -8,6 +9,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const searchContainer = document.querySelector(".search-container");
     const searchToggle = document.querySelector(".search-toggle");
     const searchInput = document.querySelector(".search-input");
+    const searchForm = document.querySelector(".search-form");
+    const searchResults = document.querySelector("#search-results");
 
     // Account dropdown
     const accountContainer = document.querySelector(".account-container");
@@ -159,6 +162,96 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         }
     });
+
+    // SEARCH PRODUCTS
+    function searchProducts(query) {
+        const searchTerm = query.trim().toLowerCase();
+
+        if (!searchResults) return;
+
+        if (!searchTerm) {
+            searchResults.innerHTML = "";
+            searchResults.classList.remove("show");
+            return;
+        }
+
+        const matchedProducts = products.filter(product =>
+            product.name.toLowerCase().includes(searchTerm) ||
+            product.category.toLowerCase().includes(searchTerm)
+        ).slice(0, 6);
+
+        if (matchedProducts.length === 0) {
+            searchResults.innerHTML = `
+                <p class="search-empty">
+                    No products found.
+                </p>
+            `;
+        } else {
+            searchResults.innerHTML = matchedProducts.map(product => `
+                <a
+                    href="detailspage.html?id=${product.id}"
+                    class="search-result-item"
+                >
+                    <img src="${product.image}" alt="${product.name}">
+
+                    <div class="search-result-info">
+                        <h4>${product.name}</h4>
+                        <p>${product.category}</p>
+                        <span>₦${product.price.toLocaleString("en-NG")}</span>
+                    </div>
+                </a>
+            `).join("");
+        }
+
+        searchResults.classList.add("show");
+    }
+
+
+    // SEARCH AS USER TYPES
+    searchInput?.addEventListener("input", () => {
+        searchProducts(searchInput.value);
+    });
+
+
+    // SUBMIT SEARCH
+    searchForm?.addEventListener("submit", event => {
+        event.preventDefault();
+
+        const query = searchInput.value.trim();
+
+        if (!query) return;
+
+        const matchedProducts = products.filter(product =>
+            product.name.toLowerCase().includes(query.toLowerCase()) ||
+            product.category.toLowerCase().includes(query.toLowerCase())
+        );
+
+        if (matchedProducts.length > 0) {
+            window.location.href = `detailspage.html?id=${matchedProducts[0].id}`;
+        } else {
+            searchProducts(query);
+        }
+    });
+
+
+    // CLOSE SEARCH DROPDOWN
+    function closeSearch() {
+        if (!searchContainer || !searchToggle) return;
+
+        searchContainer.classList.remove("active");
+
+        searchToggle.setAttribute("aria-expanded", "false");
+        searchToggle.setAttribute("aria-label", "Open search");
+
+        if (searchInput) {
+            searchInput.value = "";
+        }
+
+        if (searchResults) {
+            searchResults.innerHTML = "";
+            searchResults.classList.remove("show");
+        }
+    }
 });
 
 
