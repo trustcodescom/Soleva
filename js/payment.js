@@ -1,4 +1,4 @@
-import { getCartTotal } from "./cart.js";
+import { getCartTotal, clearCart } from "./cart.js";
 
 const paymentPage = document.querySelector(".payment-page");
 
@@ -30,7 +30,9 @@ if (paymentPage && continuePayment) {
 
         const method = selectedMethod.value;
 
-        alert(`Demo: ${method.toUpperCase()} payment selected.`);
+        alert(`Demo: ${method.toUpperCase()} payment completed.`);
+
+        clearCart();
 
         window.location.href = "payment-success.html";
 

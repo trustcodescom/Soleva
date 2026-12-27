@@ -122,3 +122,12 @@ export function getCartTotal() {
         0
     );
 }
+
+
+
+
+
+// CLEAR CART
+export function clearCart() {
+    localStorage.removeItem("soleva-cart");
+}
