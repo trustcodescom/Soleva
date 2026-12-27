@@ -38,7 +38,7 @@ function renderCheckoutSummary() {
         const itemTotal = item.price * item.quantity;
 
         subtotal += itemTotal;
-
+        
         return `
             <div class="checkout-product">
 
@@ -50,8 +50,12 @@ function renderCheckoutSummary() {
                 <div class="checkout-product-details">
                     <h3>${item.name}</h3>
 
-                    <p>Size: ${item.size || "Not selected"}</p>
-                    <p>Colour: ${item.color || "Not selected"}</p>
+                    <p>
+                        ${[
+                            item.size ? `Size: ${item.size}` : "",
+                            item.color ? `Colour: ${item.color}` : ""
+                        ].filter(Boolean).join(" · ")}
+                    </p>
                 </div>
 
                 <span class="checkout-product-price">
@@ -80,14 +84,14 @@ renderCheckoutSummary();
     const checkoutForm = document.querySelector("#checkout-form");
 
     // FORM INPUTS
-    const email = document.querySelector("#email");
+    const email = document.querySelector("#checkout-email");
     const firstName = document.querySelector("#first-name");
     const lastName = document.querySelector("#last-name");
-    const phone = document.querySelector("#phone");
+    const phone = document.querySelector("#checkout-phone");
 
-    const address = document.querySelector("#address");
-    const city = document.querySelector("#city");
-    const state = document.querySelector("#state");
+    const address = document.querySelector("#checkout-address");
+    const city = document.querySelector("#checkout-city");
+    const state = document.querySelector("#checkout-state");
 
     checkoutForm.addEventListener("submit", (event) => {
 
@@ -151,7 +155,7 @@ renderCheckoutSummary();
         }
 
         if (isValid) {
-            console.log("Checkout form is valid.");
+            window.location.href = "payment.html";
         }
 
     });

@@ -1,0 +1,306 @@
+/* =========================
+   PAYMENT PAGE
+========================= */
+
+.payment-page {
+    min-height: 70vh;
+    padding: 3rem 1rem;
+    background: var(--color-background);
+}
+
+.payment-container {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.payment-heading {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.payment-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    color: var(--color-text);
+    margin-bottom: .6rem;
+}
+
+.payment-heading p {
+    color: var(--color-muted);
+    font-size: .9rem;
+}
+
+
+/* =========================
+   PAYMENT CONTENT
+========================= */
+
+.payment-content {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 1.2rem;
+}
+
+
+/* =========================
+   PAYMENT TOTAL
+========================= */
+
+.payment-total {
+    padding-bottom: 1.3rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.payment-total span {
+    display: block;
+    color: var(--color-muted);
+    font-size: .85rem;
+    margin-bottom: .5rem;
+}
+
+.payment-total h2 {
+    color: var(--color-accent);
+    font-size: 1.8rem;
+}
+
+
+/* =========================
+   PAYMENT METHODS
+========================= */
+
+.payment-methods h2 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: 1rem;
+    margin-bottom: .8rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color .2s ease;
+}
+
+.payment-option:has(input:checked) {
+    border-color: var(--color-accent);
+    background: #B66A500A;
+}
+
+.payment-option input {
+    accent-color: var(--color-accent);
+    width: 17px;
+    height: 17px;
+}
+
+.payment-option span {
+    display: flex;
+    flex-direction: column;
+    gap: .3rem;
+}
+
+.payment-option strong {
+    font-size: .9rem;
+    color: var(--color-text);
+}
+
+.payment-option small {
+    color: var(--color-muted);
+    font-size: .78rem;
+}
+
+
+/* =========================
+   CONTINUE BUTTON
+========================= */
+
+#continue-payment {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .7rem;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    background: var(--color-accent);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: .9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+#continue-payment:hover {
+    background: #98533D;
+}
+
+
+/* =========================
+   DEMO NOTE
+========================= */
+
+.payment-demo-note {
+    text-align: center;
+    color: var(--color-muted);
+    font-size: .75rem;
+    margin-top: 1rem;
+}
+
+.payment-option img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (min-width: 768px) {
+
+    .payment-page {
+        padding: 4rem 1.5rem;
+    }
+
+    .payment-content {
+        padding: 2rem;
+    }
+
+    .payment-heading h1 {
+        font-size: 2.2rem;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   PAYMENT SUCCESS
+========================= */
+
+.payment-success {
+    text-align: center;
+    padding: 2.5rem 1.2rem;
+    margin-top: 2rem;
+    border-radius: 12px;
+    background: var(--color-surface);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e8f5ec;
+    color: #26834a;
+    font-size: 2rem;
+}
+
+.payment-success h1 {
+    font-family: Georgia, serif;
+    font-size: 1.7rem;
+    color: var(--color-text);
+    margin-bottom: .8rem;
+}
+
+.payment-success p {
+    max-width: 380px;
+    margin: 0 auto 1.8rem;
+    color: var(--color-muted);
+    font-size: .9rem;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   CONTINUE SHOPPING BUTTON
+========================= */
+
+.continue-shopping-btn {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+    padding: 1rem 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .7rem;
+    background: var(--color-accent);
+    color: #fff;
+    border-radius: 6px;
+    font-size: .9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s ease;
+}
+
+.continue-shopping-btn:hover {
+    background: #98533D;
+}
+
+
+/* =========================
+   TABLET & DESKTOP
+========================= */
+
+@media (min-width: 768px) {
+
+    .payment-success {
+        padding: 3.5rem 2rem;
+        margin-top: 3rem;
+    }
+
+    .success-icon {
+        width: 85px;
+        height: 85px;
+        font-size: 2.3rem;
+    }
+
+    .payment-success h1 {
+        font-size: 2.2rem;
+    }
+
+    .payment-success p {
+        font-size: .95rem;
+    }
+
+}

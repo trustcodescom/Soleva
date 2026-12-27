@@ -6,6 +6,8 @@ import "./product.js";
 import "./cart-ui.js";
 import "./cart-page.js";
 import "./checkout.js";
+import "./payment.js";
+import "./account.js";
 import { observeAnimations } from "./animation.js";
 observeAnimations();
 

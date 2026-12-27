@@ -124,7 +124,7 @@
                         </button>
 
                         <div class="account-dropdown" id="account-dropdown">
-                            <a href="login.html">Login</a>
+                            <a href="account.html">Login</a>
                         </div>
 
                     </div>
@@ -389,7 +389,20 @@
                                 <!-- Products generated with JavaScript -->
 
                             </div>
+                            <!-- DISCOUNT CODE -->
+                            <div class="checkout-discount">
 
+                                <input
+                                    type="text"
+                                    id="discount-code"
+                                    placeholder="Discount code"
+                                >
+
+                                <button type="button" id="apply-discount">
+                                    Apply
+                                </button>
+
+                            </div>
 
                             <!-- ORDER TOTALS -->
                             <div class="checkout-totals">
@@ -413,7 +426,7 @@
 
 
                             <!-- PLACE ORDER -->
-                            <button type="submit" class="place-order-btn" id="place-order-btn">
+                            <button type="submit" form="checkout-form" class="place-order-btn" id="place-order-btn">
                                 Place Order
                                 <i class="fa-solid fa-arrow-right"></i>
                             </button>

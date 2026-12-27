@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <!-- ==========================================
+            Basic Meta Tags
+        =========================================== -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- ==========================================
+            SEO Meta Tags
+        =========================================== -->
+        <title>Account | Soleva</title>
+
+        <meta name="description"
+            content="Discover quality footwear for every style at SOLEVA. Shop sneakers, casual shoes, formal footwear, sports shoes, and more.">
+
+        <meta name="author" content="Patrick Trust Ikechukwu">
+
+        <!-- ==========================================
+            Theme Color
+        =========================================== -->
+        <meta name="theme-color" content="#111111">
+
+        <!-- ==========================================
+            Favicon
+        =========================================== -->
+        <link rel="icon" type="image/png" href="images/logo/favicon.png">
+
+        <!-- ==========================================
+            Google Fonts
+        =========================================== -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+        <link rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin>
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+            rel="stylesheet">
+
+        <!-- ==========================================
+            Font Awesome
+        =========================================== -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+        <!-- ==========================================
+            CSS Files
+        =========================================== -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/account.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/animations.css">
+        <link rel="stylesheet" href="css/responsive.css">
+
+    </head>
+
+    <body>
+        <!-- Announcement Bar -->
+        <div class="announcement-bar">
+            <p>Complimentary delivery on orders over <span>&#8358;100,000</span></p>
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header-container container">
+                <!-- Mobile Menu Button -->
+                <button class="menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <!-- logo -->
+                <div class="logo-container">
+                    <a href="index.html" class="logo" aria-label="SoleEva home">
+                        <img src="assets/images/logo/image.svg" alt="SoleEva">
+                    </a>
+                </div>
+                <!-- navigation -->
+                <div class="nav-container">
+                    <nav class="nav" aria-label="Main navigation">
+                        <ul id="nav-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="shop.html">Category</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <!-- Header Actions -->
+               <div class="header-actions">
+                    <!-- Search --> 
+                    <div class="search-container"> 
+                        <button class="search-toggle" aria-label="Open search" aria-expanded="false"> <i class="fa-solid fa-magnifying-glass"></i> </button>
+
+                        <form class="search-form" role="search">
+                            <input
+                                type="search"
+                                class="search-input"
+                                id="search-input"
+                                placeholder="Search shoes..."
+                                aria-label="Search shoes"
+                            >
+                            <button type="submit" aria-label="Submit search">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </form>
+                        
+                    </div> 
+                    <!-- Account Dropdown -->
+                    <div class="account-container">
+
+                        <button
+                            class="account-toggle"
+                            aria-label="Account options"
+                            aria-expanded="false"
+                            aria-controls="account-dropdown"
+                        >
+                            <i class="fa-regular fa-user"></i>
+                        </button>
+
+                        <div class="account-dropdown" id="account-dropdown">
+                            <a href="account.html">Login</a>
+                        </div>
+
+                    </div>
+                    <!-- Cart --> 
+                    <div class="cart-container"> 
+                        <a href="cart.html" class="cart-link" aria-label="Shopping Cart"> 
+                            <i class="fa-solid fa-cart-shopping"></i> 
+                        </a> 
+                    </div> 
+                </div>
+            </div>
+        </header>
+            <main class="account-page">
+
+                <div class="account-container">
+
+                    <div class="account-heading">
+                        <h1>Welcome to SoleEva</h1>
+                        <p>Sign in to your account or create a new one.</p>
+                    </div>
+
+                    <div class="account-card">
+
+                        <!-- LOGIN / SIGN UP CONTENT GOES HERE -->
+                        <!-- LOGIN FORM -->
+                        <div class="account-form login-form">
+
+                            <h2>Welcome Back</h2>
+                            <p class="form-description">Login to access your SoleEva account.</p>
+
+                            <form id="login-form">
+
+                                <div class="account-input-group">
+                                    <label for="login-email">Email Address</label>
+                                    <input
+                                        type="email"
+                                        id="login-email"
+                                        placeholder="Enter your email"
+                                    >
+                                </div>
+
+                                <div class="account-input-group">
+                                    <label for="login-password">Password</label>
+
+                                    <div class="password-input">
+                                        <input
+                                            type="password"
+                                            id="login-password"
+                                            placeholder="Enter your password"
+                                        >
+
+                                        <button type="button" class="toggle-password">
+                                            <i class="fa-regular fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="login-options">
+                                    <label>
+                                        <input type="checkbox">
+                                        Remember me
+                                    </label>
+
+                                    <a href="#">Forgot password?</a>
+                                </div>
+
+                                <button type="submit" class="account-submit-btn">
+                                    Login
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+
+                            </form>
+
+                            <p class="account-switch">
+                                Don't have an account?
+                                <a href="#" id="show-signup">Create Account</a>
+                            </p>
+
+                        </div>
+
+
+                        <!-- SIGN UP FORM -->
+                        <div class="account-form signup-form" id="signup-section" hidden>
+
+                            <h2>Create Account</h2>
+                            <p class="form-description">Join SoleEva for a better shopping experience.</p>
+
+                            <form id="signup-form">
+
+                                <div class="account-input-row">
+
+                                    <div class="account-input-group">
+                                        <label for="signup-first-name">First Name</label>
+                                        <input
+                                            type="text"
+                                            id="signup-first-name"
+                                            placeholder="First name"
+                                        >
+                                    </div>
+
+                                    <div class="account-input-group">
+                                        <label for="signup-last-name">Last Name</label>
+                                        <input
+                                            type="text"
+                                            id="signup-last-name"
+                                            placeholder="Last name"
+                                        >
+                                    </div>
+
+                                </div>
+
+                                <div class="account-input-group">
+                                    <label for="signup-email">Email Address</label>
+                                    <input
+                                        type="email"
+                                        id="signup-email"
+                                        placeholder="Enter your email"
+                                    >
+                                </div>
+
+                                <div class="account-input-group">
+                                    <label for="signup-phone">Phone Number</label>
+                                    <input
+                                        type="tel"
+                                        id="signup-phone"
+                                        placeholder="Enter your phone number"
+                                    >
+                                </div>
+
+                                <div class="account-input-group">
+                                    <label for="signup-password">Password</label>
+                                    <div class="password-input">
+                                        <input
+                                            type="password"
+                                            id="signup-password"
+                                            placeholder="Create a password"
+                                        >
+                                        <button type="button" class="toggle-password">
+                                            <i class="fa-regular fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="account-input-group">
+                                    <label for="confirm-password">Confirm Password</label>
+                                    <input
+                                        type="password"
+                                        id="confirm-password"
+                                        placeholder="Confirm your password"
+                                    >
+                                </div>
+
+                                <button type="submit" class="account-submit-btn">
+                                    Create Account
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+
+                            </form>
+
+                            <p class="account-switch">
+                                Already have an account?
+                                <a href="#" id="show-login">Login</a>
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </main>
+        <footer class="footer">
+            <div class="container">
+
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        SOLEVA
+                    </a>
+
+                    <p>
+                        Step into comfort, confidence, and timeless style.
+                        Discover footwear that moves with you.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="shop.html">Categories</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Support -->
+                <div class="footer-links">
+                    <h3>Customer Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="TikTok">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Soleva. All rights reserved.</p>
+
+                    <p>
+                        Designed & Developed by
+                        <a href="#" target="_blank" rel="noopener noreferrer">
+                            Patrick Trust Ikechukwu
+                        </a>
+                    </p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms & Conditions</a>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+        
+        <div class="toast-notification" id="toast">
+            <i class="fa-solid fa-circle-check"></i>
+            <span id="toast-message"></span>
+        </div>
+
+        <!-- Scripts -->
+        <script type="module" src="js/script.js"></script>
+    </body>
+</html>

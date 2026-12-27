@@ -1,0 +1,244 @@
+/* =========================
+   ACCOUNT PAGE
+========================= */
+
+.account-page {
+    min-height: 75vh;
+    padding: 3rem 1rem;
+    background: var(--color-background);
+}
+
+.account-container {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.account-heading {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.account-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    color: var(--color-text);
+    margin-bottom: .6rem;
+}
+
+.account-heading p {
+    color: var(--color-muted);
+    font-size: .9rem;
+}
+
+
+/* =========================
+   ACCOUNT CARD
+========================= */
+
+.account-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 1.4rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .03);
+}
+
+.account-form h2 {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    color: var(--color-text);
+    margin-bottom: .5rem;
+}
+
+.form-description {
+    color: var(--color-muted);
+    font-size: .85rem;
+    line-height: 1.6;
+    margin-bottom: 1.7rem;
+}
+
+
+/* =========================
+   INPUT GROUPS
+========================= */
+
+.account-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    margin-bottom: 1.2rem;
+    min-width: 0;
+}
+
+.account-input-group label {
+    color: var(--color-text);
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.account-input-group input {
+    width: 100%;
+    min-width: 0;
+    padding: .9rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    outline: none;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-size: .9rem;
+    font-family: Arial, sans-serif;
+    transition: border-color .2s ease;
+}
+
+.account-input-group input:focus {
+    border-color: var(--color-accent);
+}
+
+.account-input-group input::placeholder {
+    color: #aaa;
+}
+
+
+/* =========================
+   PASSWORD INPUT
+========================= */
+
+.password-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-input input {
+    padding-right: 3rem;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 1rem;
+    border: none;
+    background: transparent;
+    color: var(--color-muted);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+
+/* =========================
+   LOGIN OPTIONS
+========================= */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .5rem;
+    flex-wrap: nowrap;
+    margin: .3rem 0 1.5rem;
+    font-size: .78rem;
+}
+
+.login-options label {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+     white-space: nowrap;
+    color: var(--color-muted);
+}
+
+.login-options input {
+    accent-color: var(--color-accent);
+}
+
+.login-options a,
+.account-switch a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* =========================
+   FORM BUTTON
+========================= */
+
+.account-submit-btn {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .7rem;
+    border: none;
+    border-radius: 6px;
+    background: var(--color-accent);
+    color: white;
+    font-size: .9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.account-submit-btn:hover {
+    background: #98533D;
+}
+
+
+/* =========================
+   ACCOUNT SWITCH
+========================= */
+
+.account-switch {
+    margin-top: 1.5rem;
+    text-align: center;
+    color: var(--color-muted);
+    font-size: .83rem;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   SIGN UP FORM
+========================= */
+
+.account-input-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
+
+.account-form[hidden] {
+    display: none;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (min-width: 768px) {
+
+    .account-page {
+        padding: 4rem 1.5rem;
+    }
+
+    .account-card {
+        padding: 2rem;
+    }
+
+    .account-heading h1 {
+        font-size: 2.2rem;
+    }
+
+    .account-input-row {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+}
